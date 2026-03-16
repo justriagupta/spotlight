@@ -60,7 +60,7 @@ export default function HomePage() {
         <div className="text-center space-y-2">
           <div className="text-6xl">🎬</div>
           <h1 ref={titleRef} className="text-4xl font-black text-white">SpotLight</h1>
-          <p className="text-gray-400">Swipe n Watch</p>
+          <p className="text-gray-400">Swipe. Vote. Watch together.</p>
         </div>
 
         {/* Name input */}
